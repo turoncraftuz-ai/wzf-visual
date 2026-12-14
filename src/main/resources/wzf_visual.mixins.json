@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "uz.wzf.visual.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "TitleScreenMixin",
+    "InGameHudMixin",
+    "MouseMixin",
+    "ParticleManagerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "wzf_visual",
+  "version": "${version}",
+  "name": "WZF VISUAL",
+  "description": "WZF Visual — qishki bosh menyu, qanot va toj kosmetikalari, Qishki GUI hamda FPS Boost (Fabric 1.21.4).",
+  "authors": [
+    "WZF"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "uz.wzf.visual.WzfVisualClient"
+    ]
+  },
+  "mixins": [
+    "wzf_visual.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.5",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
